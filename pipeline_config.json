@@ -1,0 +1,46 @@
+{
+  "RepoRoot": "D:\\ULTJBSharp_Dev",
+  "ProjectRoot": "D:\\ULTJBSharp_Dev\\ULTJBSharp",
+  "GitHub": {
+    "Username": "Gdaki",
+    "Repository": "ULTJBSharp",
+    "Remote": "https://github.com/Gdaki/ULTJBSharp.git",
+    "AutoPushMode": "Ask"
+  },
+  "Build": {
+    "Configuration": "Release",
+    "Platform": "AnyCPU",
+    "SolutionName": "ULTJBSharp.sln",
+    "OutDir": "_Workflow/build_output",
+    "DeployDir": "_Workflow/deploy_output",
+    "LogDir": "_Workflow/logs/pipeline"
+  },
+  "Server": {
+    "Host": "172.240.47.87",
+    "Port": 22,
+    "Username": "root",
+    "Password": {
+      "Value": "@\"\\nAjJ8\\u003evrnnd4*{k5;:Tr~9D2+qR\\n\"@",
+      "Type": "HereString"
+    },
+    "RemotePath": "/home/container/csgo/addons/counterstrikesharp/plugins/UltimateJailbreak",
+    "LocalSyncDir": "_ServerSync/addons/counterstrikesharp/plugins/UltimateJailbreak"
+  },
+  "Steam": {
+    "GameServerToken": "FC09768A7498242E58C18B764E3FD7E7"
+  },
+  "Directories": {
+    "Src": "src",
+    "Workflow": "_Workflow",
+    "Scripts": "_Workflow/scripts",
+    "Logs": "_Workflow/logs",
+    "PipelineLogs": "_Workflow/logs/pipeline",
+    "ServerSyncRoot": "_ServerSync"
+  },
+  "Flags": {
+    "EnableAutoSync": true,
+    "EnableGitAutoCommit": true,
+    "AskEveryPush": true,
+    "VerboseLogging": true
+  }
+}
